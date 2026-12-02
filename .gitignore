@@ -60,8 +60,8 @@ __pycache__/
 .venv/
 venv/
 
-# PHP dependencies
-vendor/
+# PHP dependencies (root only; do not ignore template assets/css/vendor or assets/js/vendor folders)
+/vendor/
 
 # IDE and editor settings
 .vscode/
