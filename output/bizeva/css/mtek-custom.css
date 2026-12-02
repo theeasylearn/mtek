@@ -1,0 +1,717 @@
+/* ==========================================================================
+   M Tek Copper Limited — Scoped Styles for Bizeva Homepage 09
+   Preserves original Homepage 09 colors (#7cd56e, #091413, #f7f7f1, #ffffff),
+   typography, and layout while fitting verified M Tek Copper assets & modules.
+   ========================================================================== */
+
+/* Brand logo sizing & contrast pills across overlay, sticky, and mobile headers */
+.demo-nine .pbmit-header-style-8 .pbmit-logo-area .site-title img {
+    max-height: 44px;
+    width: auto !important;
+    object-fit: contain;
+}
+
+.demo-nine .pbmit-header-style-8 .pbmit-logo-area .pbmit-main-logo {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 6px 14px;
+    border-radius: 999px;
+    box-shadow: 0 4px 14px rgba(9, 20, 19, 0.25);
+}
+
+.demo-nine .pbmit-header-style-8 .pbmit-sticky-header .pbmit-logo-area .pbmit-sticky-logo,
+.demo-nine .pbmit-header-style-8 .pbmit-logo-area .pbmit-responsive-logo {
+    max-height: 40px;
+    width: auto !important;
+}
+
+.demo-nine .pbmit-header-style-8 .pbmit-right-box {
+    flex-shrink: 0;
+}
+
+/* Subtle legibility scrim on daylight industrial hero photos */
+.pbmit-slider-nine .pbmit-slider-item .pbmit-slider-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(9, 20, 19, 0.70) 0%,
+        rgba(9, 20, 19, 0.48) 50%,
+        rgba(9, 20, 19, 0.85) 100%
+    );
+    z-index: 0;
+}
+
+.pbmit-slider-nine .swiper-slide-active .pbmit-slider-desc,
+.pbmit-slider-nine .swiper-slide-active .pbmit-slider-title {
+    opacity: 1 !important;
+    color: #ffffff !important;
+}
+
+/* Marquee section background using real M Tek Conform extrusion machine photo */
+.team-nine-bg {
+    background-image: linear-gradient(rgba(9, 20, 19, 0.62), rgba(9, 20, 19, 0.56)),
+        url(../assets/mtek/facility/extrusion_head.jpg) !important;
+    background-position: center center;
+    background-size: cover;
+}
+
+/* Highlight card checklist alignment cleanly fitted into white right highlight box */
+.mtek-highlight-checklist {
+    list-style: none;
+    margin: 14px 0 0;
+    padding: 0;
+}
+
+.mtek-highlight-checklist li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--pbmit-blackish-color);
+    font-weight: 500;
+}
+
+.mtek-highlight-checklist li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #1c6b14;
+    font-weight: 700;
+}
+
+/* Product portfolio 14-item image cropping & sticky left filter pills */
+.mtek-product-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 22px;
+    margin-bottom: 18px;
+}
+
+.mtek-filter-btn {
+    border: 1px solid rgba(9, 20, 19, 0.18);
+    background: #ffffff;
+    color: var(--pbmit-secondary-color);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 7px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.mtek-filter-btn:hover,
+.mtek-filter-btn.is-active {
+    background: var(--pbmit-secondary-color);
+    color: #ffffff;
+    border-color: var(--pbmit-secondary-color);
+}
+
+.mtek-filter-btn.is-active {
+    box-shadow: 0 0 0 2px var(--pbmit-global-color);
+}
+
+/* Product portfolio native Homepage 09 service-style-6 typography & proportions */
+@media (min-width: 1200px) {
+    .demo-nine .service-nine-rightbox {
+        padding-left: 48px !important;
+    }
+    .demo-nine .service-nine-leftbox {
+        position: sticky;
+        top: 96px;
+        margin-right: 30px !important;
+        min-height: 460px;
+    }
+}
+
+.demo-nine .pbmit-service-style-6 .pbmit-title-wrap {
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.demo-nine .pbmit-service-style-6 .pbmit-service-title {
+    margin-left: 20px !important;
+    font-size: 22px;
+    line-height: 28px;
+    flex: 1;
+}
+
+.demo-nine .pbmit-service-style-6.pbmit-active .pbmit-service-title {
+    font-size: 28px !important;
+    line-height: 36px !important;
+}
+
+.demo-nine .pbmit-service-style-6 .pbmit-serv-cat a {
+    white-space: nowrap !important;
+    font-size: 12px !important;
+    padding: 4px 12px !important;
+    display: inline-block;
+}
+
+.demo-nine .pbmit-service-style-6 .pbmit-desc-wrapper {
+    padding: 20px 0 26px 42px !important;
+}
+
+.demo-nine .pbmit-service-style-6 .pbmit-short-description {
+    font-size: 17px !important;
+    line-height: 26px !important;
+}
+
+.demo-nine .pbmit-service-style-6 .pbmit-image-wrap {
+    padding-left: 42px !important;
+}
+
+.pbmit-element-service-style-6 .pbmit-image-wrap img.pbmit-service-image1,
+.pbmit-element-service-style-6 .pbmit-image-wrap img.pbmit-service-image2 {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.mtek-product-hidden {
+    display: none !important;
+}
+
+/* Product Slider inside dark portfolio-sec-two (Product Name -> Image -> Buttons -> Detail) */
+.demo-nine .mtek-prod-slider-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 36px;
+}
+
+.demo-nine .mtek-prod-slider-header .pbmit-subtitle {
+    color: var(--pbmit-global-color);
+}
+
+.demo-nine .mtek-prod-slider-header .pbmit-title {
+    color: #ffffff;
+    margin-bottom: 0;
+}
+
+.demo-nine .mtek-prod-slider-nav {
+    position: relative;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 10px;
+}
+
+.demo-nine .mtek-prod-slider-nav .swiper-buttons {
+    display: none !important;
+}
+
+.demo-nine .mtek-prod-slider-nav .swiper-button-next,
+.demo-nine .mtek-prod-slider-nav .swiper-button-prev {
+    position: static !important;
+    margin: 0 !important;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    background: rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    transition: all 0.25s ease;
+}
+
+.demo-nine .mtek-prod-slider-nav .swiper-button-next:hover,
+.demo-nine .mtek-prod-slider-nav .swiper-button-prev:hover {
+    background: var(--pbmit-global-color);
+    border-color: var(--pbmit-global-color);
+    color: #091413;
+}
+
+.demo-nine .mtek-prod-slide-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    height: 100%;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.demo-nine .mtek-prod-slide-card:hover {
+    border-color: var(--pbmit-global-color);
+    transform: translateY(-2px);
+}
+
+.demo-nine .mtek-pslide-head .mtek-pslide-num {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--pbmit-global-color);
+    margin-bottom: 6px;
+}
+
+.demo-nine .mtek-pslide-head .mtek-pslide-title {
+    font-size: 22px;
+    line-height: 1.3;
+    margin: 0;
+    color: #ffffff;
+}
+
+.demo-nine .mtek-pslide-head .mtek-pslide-title a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.demo-nine .mtek-pslide-head .mtek-pslide-title a:hover {
+    color: var(--pbmit-global-color);
+}
+
+.demo-nine .mtek-pslide-img {
+    border-radius: 8px;
+    overflow: hidden;
+    background: #122120;
+}
+
+.demo-nine .mtek-pslide-img img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    display: block;
+}
+
+.demo-nine .mtek-pslide-btns {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.demo-nine .mtek-pslide-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--pbmit-global-color);
+    color: #091413;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 7px 14px;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.demo-nine .mtek-pslide-btn-primary:hover {
+    background: #ffffff;
+    color: #091413;
+}
+
+.demo-nine .mtek-pslide-tag {
+    display: inline-block;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 5px 11px;
+    border-radius: 999px;
+    text-decoration: none;
+}
+
+.demo-nine .mtek-pslide-tag:hover {
+    border-color: var(--pbmit-global-color);
+    color: var(--pbmit-global-color);
+}
+
+.demo-nine .mtek-pslide-detail {
+    font-size: 14px;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.78);
+    margin: 0;
+}
+
+.demo-nine .mtek-prod-slider .swiper-pagination {
+    position: static;
+    margin-top: 24px;
+}
+
+.demo-nine .mtek-prod-slider .swiper-pagination-bullet {
+    background: rgba(255, 255, 255, 0.35);
+    opacity: 1;
+}
+
+.demo-nine .mtek-prod-slider .swiper-pagination-bullet-active {
+    background: var(--pbmit-global-color);
+}
+
+/* Milestones & Media Top Intro + Responsive 2-per-line Grid */
+.demo-nine .mtek-milestones-intro {
+    max-width: 780px;
+    margin-bottom: 36px;
+}
+
+.demo-nine .mtek-milestones-intro .pbmit-heading-desc {
+    margin: 14px 0 22px;
+}
+
+.demo-nine .mtek-milestones-grid .pbmit-blog-style-6 {
+    margin-bottom: 0;
+}
+
+.demo-nine .mtek-milestones-grid .pbmit-blog-style-6 .pbminfotech-post-item {
+    display: block;
+    width: 100%;
+}
+
+.demo-nine .mtek-milestones-grid .pbmit-blog-style-6 .pbmit-featured-container {
+    padding-bottom: 12px;
+}
+
+.demo-nine .mtek-milestones-grid .pbmit-blog-style-6 .pbmit-featured-wrapper {
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.demo-nine .mtek-milestones-grid .mtek-banner-contain img {
+    object-fit: contain !important;
+    background: #ffffff;
+    padding: 10px;
+}
+
+/* Section 5 Technology 4-step image crop containment */
+.demo-nine .static-box-sec-nine .pbmit-static-box-style-1 .pbmit-img-wrap {
+    overflow: hidden;
+    height: 280px;
+}
+
+.demo-nine .static-box-sec-nine .pbmit-static-box-style-1 .pbmit-img-wrap img {
+    width: 100%;
+    height: 280px !important;
+    object-fit: cover;
+}
+
+/* About section photo proportions matching Homepage 09 */
+.demo-nine .about-nine-left-col .about-nine-leftbox img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.demo-nine .about-nine-leftbox .fid-style-3-wrap {
+    padding: 40px 28px !important;
+    border-radius: 8px;
+}
+
+.demo-nine .about-nine-right-col .pbmit-right-area img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Award / Certification clean alignment & proportions */
+@media (min-width: 1200px) {
+    .demo-nine .award-sec-nine .pbmit-head-area {
+        margin-bottom: 42px !important;
+    }
+    .demo-nine .award-sec-nine .pbmit-head-area .pbmit-custom-heading .pbmit-title,
+    .demo-nine .award-sec-nine .pbmit-element-award-box-style-1 {
+        padding-left: 48px !important;
+    }
+}
+
+.demo-nine .award-sec-nine .pbmit-custom-heading .pbmit-title {
+    font-size: clamp(36px, 4vw, 56px) !important;
+    line-height: 1.12 !important;
+}
+
+.demo-nine .award-sec-nine .award-client-img img {
+    width: 100%;
+    max-width: 240px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.demo-nine .award-sec-nine .pbmit-award-box-style-1 .pbmit-award-title {
+    font-size: 19px !important;
+    line-height: 26px !important;
+    padding-right: 16px;
+}
+
+/* Leadership & Quality card inner layout */
+.demo-nine .testimonial-nine .pbmit-testimonial-style-6 .pbmit-box-content-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Compact proportional Footer (matching Homepage 09 white aesthetic without excess height) */
+.demo-nine .pbmit-footer-style-2 .pbmit-footer-main {
+    padding-top: 64px !important;
+}
+
+.demo-nine .pbmit-footer-style-2 .pbmit-footer-col {
+    gap: 18px !important;
+}
+
+.demo-nine .pbmit-footer-style-2 .pbmit-footer-list .pbmit-list-item-title,
+.demo-nine .pbmit-footer-style-2 .pbmit-footer-info .pbmit-list-item-title,
+.demo-nine .pbmit-footer-style-2 .pbmit-footer-socials .pbmit-social-links li a,
+.demo-nine .pbmit-footer-style-2 .pbmit-footer-desc {
+    font-size: 16px !important;
+    line-height: 24px !important;
+}
+
+.demo-nine .pbmit-footer-style-2 .pbmit-footer-socials .pbmit-social-links li:not(:last-child) {
+    padding-bottom: 10px !important;
+}
+
+.demo-nine .pbmit-footer-style-2 .pbmit-footer-bgtext {
+    justify-content: center;
+    align-items: baseline;
+    flex-wrap: nowrap;
+    margin-left: 0 !important;
+    margin-top: 24px;
+}
+
+.demo-nine .pbmit-footer-style-2 .pbmit-footer-bg-title {
+    font-size: clamp(42px, 8.8vw, 132px) !important;
+    line-height: 0.95 !important;
+    white-space: nowrap !important;
+}
+
+.demo-nine .pbmit-footer-style-2 .pbmit-footer-bgtext .pbmit-reg {
+    padding-top: 10px !important;
+    font-size: clamp(22px, 2.8vw, 42px) !important;
+    line-height: 1 !important;
+}
+
+/* Client logos uniform bounding box inside Homepage 09 6-col bordered carousel */
+.pbmit-client-style-3 .pbmit-featured-wrapper {
+    background: #ffffff;
+    padding: 18px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 92px;
+    border-radius: 6px;
+}
+
+.pbmit-client-style-3 .pbmit-featured-wrapper img {
+    max-height: 48px;
+    width: auto !important;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* Blog / Corporate News uniform card image aspect ratio */
+.pbmit-element-blog-style-6 .pbmit-featured-wrapper img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+/* Leadership & Quality avatars (replacing dummy portrait photos cleanly) */
+.mtek-leader-badge {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--pbmit-secondary-color);
+    color: var(--pbmit-global-color);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0.04em;
+    flex-shrink: 0;
+}
+
+/* 15-Category Investor Directory integrated cleanly into Blog / Disclosure section */
+.mtek-investor-panel {
+    margin-top: 56px;
+    padding: 36px 32px;
+    background: #ffffff;
+    border: 1px solid rgba(9, 20, 19, 0.10);
+    border-radius: 12px;
+}
+
+.mtek-investor-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(9, 20, 19, 0.10);
+}
+
+.mtek-investor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.mtek-investor-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 14px;
+    border: 1px solid rgba(9, 20, 19, 0.12);
+    border-radius: 8px;
+    background: #f7f7f1;
+    color: var(--pbmit-secondary-color);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    text-align: left;
+    width: 100%;
+}
+
+.mtek-investor-link:hover {
+    background: var(--pbmit-global-color);
+    color: var(--pbmit-secondary-color);
+    border-color: var(--pbmit-global-color);
+}
+
+.mtek-inv-tag {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 2px 7px;
+    border-radius: 4px;
+    background: var(--pbmit-secondary-color);
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.mtek-inv-tag--pending {
+    background: #5c6664;
+}
+
+.mtek-investor-contacts {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(9, 20, 19, 0.10);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 14px;
+    color: #364140;
+}
+
+/* Safe local demo feedback pill */
+.mtek-demo-feedback {
+    display: none;
+    margin-top: 12px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    background: #effae9;
+    border: 1px solid #7cd56e;
+    color: #091413;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.mtek-demo-feedback.is-visible {
+    display: block;
+}
+
+/* Product Spec & Investor Notice Modals */
+.mtek-modal-spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.mtek-modal-spec-table th,
+.mtek-modal-spec-table td {
+    padding: 9px 12px;
+    border: 1px solid #e0e3dd;
+    text-align: left;
+    vertical-align: top;
+}
+
+.mtek-modal-spec-table th {
+    background: #f7f7f1;
+    width: 34%;
+    color: #091413;
+    font-weight: 600;
+}
+
+/* Ensure mobile/tablet drawer stays collapsed off-canvas until toggled via #menu-toggle */
+@media (max-width: 1200px) {
+    .demo-nine .pbmit-header-style-8 .pbmit-sticky-header {
+        display: none !important;
+    }
+
+    .demo-nine .pbmit-header-style-8 .pbmit-navbar > .pbmit-menu-wrap:not(.active) {
+        right: -400px !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+        transition: all 0.25s ease !important;
+        transition-delay: 0ms !important;
+    }
+
+    .demo-nine .pbmit-header-style-8 .pbmit-navbar > .pbmit-menu-wrap.active {
+        right: 0 !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        pointer-events: auto !important;
+        transform: translateX(0) !important;
+        transition: all 0.25s ease !important;
+        transition-delay: 0ms !important;
+    }
+
+    /* Ensure mobile toggle has explicit 42x42 hit area when search box is removed */
+    .demo-nine .pbmit-header-style-8 .pbmit-right-box,
+    .demo-nine .pbmit-header-style-8 .pbmit-menu-wrap-toggle {
+        min-width: 44px;
+        min-height: 44px;
+        display: flex !important;
+        align-items: center;
+        justify-content: flex-end;
+    }
+
+    .demo-nine .pbmit-header-style-8 .nav-menu-toggle {
+        position: static !important;
+        transform: none !important;
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+    }
+
+    /* Fix mobile hamburger SVG stroke color against white mobile header bar */
+    .demo-nine .pbmit-header-style-8 .nav-menu-toggle svg {
+        fill: #091413;
+    }
+}
+
+@media (max-width: 991px) {
+    .mtek-investor-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 575px) {
+    .mtek-investor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mtek-investor-panel {
+        padding: 22px 18px;
+    }
+}

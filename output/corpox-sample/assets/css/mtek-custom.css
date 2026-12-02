@@ -1,0 +1,294 @@
+/* Scoped M Tek Copper Limited overrides for Corpox 01 Light */
+
+.bg_image--10 {
+  background-image: url(../mtek/facility/mtek_copper_new.jpg) !important;
+  position: relative;
+}
+
+.bg_image--13 {
+  background-image: url(../mtek/facility/IMG_0505-edit.JPG) !important;
+  position: relative;
+}
+
+.bg_image--19 {
+  background-image: url(../mtek/facility/IMG_0696-edit.JPG) !important;
+  position: relative;
+}
+
+.banner-slider-area-one .slider-area::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    rgba(8, 13, 22, 0.86) 0%,
+    rgba(8, 13, 22, 0.68) 55%,
+    rgba(8, 13, 22, 0.78) 100%
+  );
+  z-index: 1;
+}
+
+.banner-slider-area-one .slider-area .title span,
+.banner-slider-area-one .slider-area .title .theme-gradient {
+  color: #74ddff !important;
+  -webkit-text-fill-color: #74ddff !important;
+}
+
+.banner-slider-area-one .slider-area .container {
+  position: relative;
+  z-index: 2;
+}
+
+.bg-cta-modern {
+  background-image: url(../mtek/facility/IMG_0743-edit.JPG) !important;
+}
+
+/* Header & Logo alignment */
+.logo a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo a img.logo-light,
+.logo a img.logo-dark {
+  max-height: 44px;
+  width: auto;
+}
+
+.mtek-corpox-wordmark {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 1.08;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.mtek-corpox-wordmark small {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  opacity: 0.85;
+}
+
+.active-light-mode header.logo-white-show .mtek-corpox-wordmark {
+  color: #ffffff;
+}
+
+.active-light-mode header.logo-white-show.sticky .mtek-corpox-wordmark,
+.active-light-mode .popup-mobile-menu .mtek-corpox-wordmark,
+.active-light-mode .inverweb-side-bar-close .mtek-corpox-wordmark,
+.active-light-mode .tmp-footer .mtek-corpox-wordmark {
+  color: #181a1f;
+}
+
+/* Product portfolio cards */
+.tmp-card.portfolio .card-image {
+  background: #ffffff;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.tmp-card.portfolio .card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 14px;
+}
+
+/* About inset photo */
+.thumbnail-about-8 .large-image img {
+  border-radius: 12px;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.thumbnail-about-8 .small-iamge-area img {
+  border-radius: 12px;
+  max-width: 240px;
+  border: 4px solid #ffffff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+}
+
+/* Still visual showcase preserving .large-video-playing dimensions */
+.large-video-playing img.mtek-showcase-still {
+  width: 100%;
+  height: 100%;
+  min-height: 440px;
+  max-height: 620px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+}
+
+/* Testimonial lab/plant thumbnails */
+.testimonial-style-two .thumbnail img {
+  border-radius: 12px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* Client logos row */
+.mtek-clients-bar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 16px;
+  align-items: center;
+  padding: 20px 24px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  margin-top: 32px;
+}
+
+.mtek-clients-bar img {
+  max-height: 36px;
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+  display: block;
+  object-fit: contain;
+}
+
+@media (max-width: 991px) {
+  .mtek-clients-bar {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575px) {
+  .mtek-clients-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Application / Team cards with real facility photos */
+.team-wrapper5 .image-area img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.mtek-leadership-strip {
+  margin-top: 36px;
+  padding: 22px 26px;
+  border-radius: 12px;
+  background: #f5f7fb;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+/* ISO standards cards replacing pricing */
+.pricing-table .pricing-table-header h1.mtek-iso-code {
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+/* Investor 15-category grid */
+.mtek-investor-panel {
+  margin-top: 56px;
+  padding: 36px;
+  border-radius: 14px;
+  background: #f5f7fb;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+.mtek-investor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+@media (max-width: 991px) {
+  .mtek-investor-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575px) {
+  .mtek-investor-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mtek-investor-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  color: #181a1f;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.mtek-investor-chip:hover {
+  border-color: var(--color-primary, #059dff);
+  color: var(--color-primary, #059dff);
+  transform: translateY(-2px);
+}
+
+/* Appointment / Quote image */
+.aapoiment-left-area-thumbnail img {
+  border-radius: 12px;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  object-fit: cover;
+}
+
+/* News image uniform height */
+.box-card-style-default .thumbnail img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.tmp-header-area .hamberger-button,
+.tmp-header-area .hamberger-button i {
+  color: #ffffff !important;
+}
+
+.tmp-header-area .dot-btn .offcanvas-bars span {
+  background: #ffffff !important;
+}
+
+/* Prevent horizontal overflow from marquee text, slick tracks, and right-edge submenus */
+html,
+body {
+  overflow-x: clip !important;
+  max-width: 100%;
+}
+
+.tmp-header-area,
+.header-default,
+.mainmenu-nav {
+  max-width: 100%;
+}
+
+.mainmenu-nav .mainmenu > li:nth-last-child(-n+2).has-droupdown .submenu {
+  left: auto;
+  right: 0;
+}
+
+.scrolling-text-area,
+.tmp-section-gap,
+.tmp-section-gapTop,
+.tmp-section-gapBottom,
+.service-area,
+.team-area,
+.testimonial-area,
+.slick-slider {
+  overflow-x: clip;
+}

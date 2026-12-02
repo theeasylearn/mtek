@@ -1,0 +1,150 @@
+phase 1
+-----------------
+Execute Phase 1 of the M Tek Copper redesign project.
+
+Analyse the original-website directory and all public-facing PHP, HTML, CSS and JavaScript files.
+
+Create a shared-assets directory containing:
+
+- logo
+- products
+- banners
+- manufacturing
+- quality
+- certifications
+- clients
+- management
+- brochures
+- investor-documents
+
+Identify the actual photographs corresponding to all 14 product categories.
+
+Extract page-wise company content, product specifications, navigation items, contact details, investor document links and testimonials.
+
+Create or update the following files:
+
+1. website-content.md
+2. products.md
+3. investor-documents.md
+4. assets-inventory.md
+5. sitemap.md
+6. broken-links.md
+
+Verify whether referenced public files exist in the original website backup.
+
+Do not copy private applicant documents, credentials or database records.
+
+Perform actual file operations and update PROJECT-STATUS.md when complete.
+
+phase 2 
+---------------------
+Execute Phase 2 of the M Tek Copper redesign project.
+
+Use only Bizeva Homepage 02 (homepage-2.html).
+
+Read website-content.md, template-analysis.md, products.md, assets-inventory.md and AGENTS.md.
+
+Create a working copy in output/bizeva.
+
+Customize the actual template source code.
+
+Replace:
+
+- Logo and company branding
+- Header and navigation
+- Both hero slides
+- Service carousel with all 14 copper products
+- About company section
+- Why Choose Us section
+- Manufacturing and technology content
+- Industry applications
+- Quality and certification information
+- News and announcements
+- Contact information and footer
+- SEO metadata
+
+Use original M Tek Copper photographs from shared-assets.
+
+Remove dummy content, irrelevant portfolio images, fictitious statistics and unnecessary template navigation.
+
+Preserve Bootstrap, Swiper, GSAP, original typography, layout and animation behavior.
+
+Create the homepage as index.html.
+
+Make all demonstration navigation meaningful. Where internal pages have not yet been developed, link to appropriate sections or clearly identify the page as pending.
+
+Launch a local server and test the website in a browser.
+
+Capture desktop and mobile screenshots, check console errors, verify all resources and fix layout problems.
+
+Update PROJECT-STATUS.md.
+
+Do not modify the other templates.
+
+
+phase 3 
+--------------------------------------
+
+Execute Phase 3 of the M Tek Copper redesign project.
+
+Use Corpox Homepage 01 Business Consulting Light Theme.
+
+Source file: white-01-index-consulting.html
+
+Create a working copy in output/corpox.
+
+Use the verified company content and assets prepared during Phase 1.
+
+Follow template-analysis.md for section-by-section content mapping.
+
+Retain the light-theme body class, original layout, slider, animations, typography and filterable portfolio functionality.
+
+Customize all three hero slides.
+
+Convert the portfolio section into a filterable copper product catalogue.
+
+Replace the pricing section with quality and certification information.
+
+Convert the appointment form into a product inquiry demonstration form. Disable submission to the template provider and do not send real inquiries.
+
+Remove all unrelated consulting content, stock images, fictitious claims and template promotional sections.
+
+Create index.html as the main homepage.
+
+Run browser tests, capture desktop and mobile screenshots and resolve errors.
+
+Update PROJECT-STATUS.md.
+
+Do not modify Bizeva or Bexon.
+
+phase 4
+-----------------------
+
+Execute Phase 4 of the M Tek Copper redesign project.
+
+Use Bexon Homepage 02 from home-02/index.html.
+
+Create a working copy in output/bexon.
+
+This template is a downloaded Elementor-generated website, not a conventional standalone HTML template.
+
+Inspect all dependencies before making changes.
+
+Ensure that downloaded JavaScript and CSS files have appropriate filenames, MIME types and relative paths. Some JavaScript resources may have been saved with HTML extensions.
+
+Preserve functional Elementor widgets, animations, sliders and responsive layouts.
+
+Replace the header, navigation, logo, three hero slides, services, portfolio, process section, testimonials, certification cards, news and footer using verified M Tek Copper content and photographs.
+
+Remove or safely disable WooCommerce features, template demo selectors, shopping features and external template-provider form endpoints.
+
+Use a standalone HTML approach where practical. Do not introduce unnecessary WordPress dependencies or rewrite the entire design in another framework.
+
+Create index.html as the homepage and resolve any resource paths affected by relocation.
+
+Test the website using a local web server.
+
+Fix JavaScript errors, broken images, missing CSS, sliders and responsive issues.
+
+Update PROJECT-STATUS.md and document any original animation that could not be preserved.
+

@@ -1,0 +1,363 @@
+/* Scoped M Tek Copper Limited overrides for Corpox 01 Light (output/corpox) */
+
+/* Hero backgrounds using verified M Tek plant & shop-floor photos */
+.bg_image--10 {
+  background-image: url(../mtek/banners/mtek_copper_new.jpg) !important;
+  position: relative;
+}
+
+.bg_image--13 {
+  background-image: url(../mtek/manufacturing/IMG_0505-edit.JPG) !important;
+  position: relative;
+}
+
+.bg_image--19 {
+  background-image: url(../mtek/manufacturing/IMG_0696-edit.JPG) !important;
+  position: relative;
+}
+
+.banner-slider-area-one .slider-area::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    rgba(8, 13, 22, 0.86) 0%,
+    rgba(8, 13, 22, 0.68) 55%,
+    rgba(8, 13, 22, 0.78) 100%
+  );
+  z-index: 1;
+}
+
+.banner-slider-area-one .slider-area .container {
+  position: relative;
+  z-index: 2;
+}
+
+.banner-slider-area-one .slider-area .top-heading span,
+.banner-slider-area-one .slider-area h1.title,
+.banner-slider-area-one .slider-area .description {
+  color: #ffffff !important;
+}
+
+.banner-slider-area-one .slider-area .title span,
+.banner-slider-area-one .slider-area .title .theme-gradient {
+  color: #74ddff !important;
+  -webkit-text-fill-color: #74ddff !important;
+}
+
+.bg-cta-modern {
+  background-image: url(../mtek/manufacturing/IMG_0743-edit.JPG) !important;
+  position: relative;
+}
+
+.bg-cta-modern::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 13, 22, 0.74);
+  z-index: 0;
+}
+
+.bg-cta-modern > .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Header & Logo alignment */
+.logo a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo a img.logo-light,
+.logo a img.logo-dark {
+  max-height: 44px;
+  width: auto;
+}
+
+.mtek-corpox-wordmark {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 1.08;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #181a1f !important;
+}
+
+.mtek-corpox-wordmark small {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  opacity: 0.85;
+}
+
+.active-light-mode .header-default .header-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-wrap: nowrap;
+}
+
+.active-light-mode .header-default .header-btn {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+@media (min-width: 992px) {
+  .active-light-mode .header-default .mainmenu-nav .mainmenu > li > a {
+    padding-left: 11px !important;
+    padding-right: 11px !important;
+  }
+}
+
+@media (max-width: 991px) {
+  .active-light-mode .header-default .dot-btn {
+    display: none !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .active-light-mode .header-default .mtek-corpox-wordmark {
+    display: none !important;
+  }
+}
+
+.active-light-mode .header-default .hamberger-button,
+.active-light-mode .header-default .hamberger-button i,
+.active-light-mode .header-default .search-area-btn,
+.active-light-mode .header-default .search-area-btn i {
+  color: #181a1f !important;
+}
+
+.active-light-mode .header-default .dot-btn .offcanvas-bars span {
+  background: #181a1f !important;
+}
+
+.mtek-pending-tag {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(5, 157, 255, 0.12);
+  color: #0369a1;
+  margin-left: 6px;
+  text-transform: uppercase;
+}
+
+/* Prevent horizontal overflow from marquee text, slick tracks, and right-edge submenus */
+html,
+body {
+  overflow-x: clip !important;
+  max-width: 100%;
+}
+
+.tmp-header-area,
+.header-default,
+.mainmenu-nav {
+  max-width: 100%;
+}
+
+.mainmenu-nav .mainmenu > li:nth-last-child(-n+2).has-droupdown .submenu {
+  left: auto;
+  right: 0;
+}
+
+.scrolling-text-area,
+.tmp-section-gap,
+.tmp-section-gapTop,
+.tmp-section-gapBottom,
+.service-area,
+.team-area,
+.testimonial-area,
+.slick-slider {
+  overflow-x: clip;
+}
+
+/* Service division thumbnails */
+.service-two-small-card .thumbnail img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Portfolio 14-product studio framing */
+.tmp-card.portfolio .thumbnail .card-image {
+  background: #ffffff;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.tmp-card.portfolio .thumbnail .card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 12px;
+}
+
+/* Authentic still facility showcase */
+.large-video-playing .thumbnail {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.large-video-playing .thumbnail img {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+}
+
+.mtek-video-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  padding: 16px 22px;
+  border-radius: 12px;
+  background: rgba(12, 16, 24, 0.84);
+  color: #ffffff;
+}
+
+/* Client logos strip */
+.mtek-clients-bar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 16px;
+  align-items: center;
+  padding: 20px 24px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  margin-top: 32px;
+}
+
+.mtek-clients-bar img {
+  max-height: 36px;
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+  display: block;
+  object-fit: contain;
+}
+
+@media (max-width: 991px) {
+  .mtek-clients-bar {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575px) {
+  .mtek-clients-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Application / team section with real facility photos */
+.team-wrapper5 .image-area img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.mtek-leadership-strip {
+  margin-top: 36px;
+  padding: 22px 26px;
+  border-radius: 12px;
+  background: #f5f7fb;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+/* ISO standards cards replacing pricing */
+.pricing-table .pricing-table-header h1.mtek-iso-code {
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.mtek-cert-thumb {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  background: #f8f9fc;
+  border-radius: 8px;
+  padding: 6px;
+  margin-bottom: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+/* Investor 15-category grid */
+.mtek-investor-panel {
+  margin-top: 56px;
+  padding: 36px;
+  border-radius: 14px;
+  background: #f5f7fb;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+.mtek-investor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+@media (max-width: 991px) {
+  .mtek-investor-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575px) {
+  .mtek-investor-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mtek-investor-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  color: #181a1f;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mtek-investor-chip:hover {
+  border-color: var(--color-primary, #059dff);
+  color: var(--color-primary, #059dff);
+  transform: translateY(-2px);
+}
+
+.aapoiment-left-area-thumbnail img {
+  border-radius: 12px;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  object-fit: cover;
+}
+
+.box-card-style-default .thumbnail img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
